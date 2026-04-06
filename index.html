@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 6 - Timnas Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center>
+        <div class="container">
+            <h1>GARUDA DI DADAKU 🇮🇩</h1>
+            <p class="subtitle">Faiz Sulthon Daud Muhammad - 20240140258</p>
+            <hr>
+
+            <!-- SEKSI VIDEO (YOUTUBE) -->
+            <h2 id="video-title">Garuda Calling - FIFA Series</h2>
+            <div class="video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/-IJBhAQAqBo" 
+                    title="YouTube video player" frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <!-- SEKSI AUDIO (LOKAL) -->
+            <h2 id="audio-title">Lagu Indonesia Raya</h2>
+            <div class="media-box">
+                <audio controls>
+                    <source src="laguindo.mp3" type="audio/mpeg">
+                    Browser Anda tidak mendukung elemen audio lokal.
+                </audio>
+            </div>
+
+            <!-- SEKSI IMAGE SLIDER (CAROUSEL) -->
+            <h2 id="image-title">Galeri Skuad Garuda (Slide)</h2>
+            <div class="slider-container">
+                <div class="slider" id="mainSlider">
+                    <img src="foto1.jpg" alt="Pemain 1">
+                    <img src="foto2.jpg" alt="Pemain 2">
+                    <img src="foto3.jpg" alt="Pemain 3">
+                    <img src="foto4.jpg" alt="Pemain 4">
+                    <img src="foto5.jpg" alt="Pemain 5">
+                    <img src="foto6.jpg" alt="Pemain 6">
+                    <img src="foto7.jpg" alt="Pemain 7">
+                </div>
+                <!-- Tombol Navigasi Slide -->
+                <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+                <button class="next" onclick="moveSlide(1)">&#10095;</button>
+            </div>
+
+            <footer class="footer">
+                <p>&copy; 2026 Faiz Sulthon Daud Muhammad - Information Technology UMY</p>
+            </footer>
+        </div>
+    </center>
+
+    <script src="script.js"></script>
+</body>
+</html>
